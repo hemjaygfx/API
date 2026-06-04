@@ -1,0 +1,23 @@
+/* Minimal global styles for the app */
+:root {
+  --bg: #0b1220;
+  --text: #e8e4dc;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* spinner used by UserList */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
